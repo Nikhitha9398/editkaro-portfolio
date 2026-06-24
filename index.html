@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Editkaro.in — Video Editing & Social Media Marketing Portfolio</title>
+    <meta
+      name="description"
+      content="Editkaro.in portfolio — short-form, long-form, gaming, football edits, eCommerce ads, documentary, color grading, anime, and ad campaigns."
+    />
+    <meta property="og:title" content="Editkaro.in — Portfolio" />
+    <meta
+      property="og:description"
+      content="A showcase of video editing and social media marketing work by Editkaro.in."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body class="min-h-screen bg-[#0a0a0f] text-white selection:bg-fuchsia-500/40">
+    <!-- ambient glow -->
+    <div class="pointer-events-none fixed inset-0 overflow-hidden">
+      <div class="absolute -top-40 -left-40 h-[500px] w-[500px] rounded-full bg-fuchsia-600/20 blur-3xl"></div>
+      <div class="absolute top-1/3 -right-40 h-[500px] w-[500px] rounded-full bg-cyan-500/20 blur-3xl"></div>
+    </div>
+
+    <!-- nav -->
+    <header class="relative z-10 mx-auto flex max-w-7xl items-center justify-between px-6 py-6">
+      <a href="#top" class="flex items-center gap-2">
+        <span class="grid h-9 w-9 place-items-center rounded-lg bg-gradient-to-br from-fuchsia-500 to-cyan-400 font-black text-black">
+          E
+        </span>
+        <span class="text-lg font-bold tracking-tight">
+          Editkaro<span class="text-fuchsia-400">.in</span>
+        </span>
+      </a>
+      <nav class="hidden gap-8 text-sm text-white/70 md:flex">
+        <a href="#work" class="hover:text-white">Work</a>
+        <a href="#about" class="hover:text-white">About</a>
+        <a href="#contact" class="hover:text-white">Contact</a>
+      </nav>
+      <a
+        href="#contact"
+        class="rounded-full bg-white px-4 py-2 text-sm font-semibold text-black transition hover:bg-fuchsia-400 hover:text-black"
+      >
+        Hire us
+      </a>
+    </header>
+
+    <!-- hero -->
+    <section id="top" class="relative z-10 mx-auto max-w-7xl px-6 pt-16 pb-24 md:pt-24">
+      <p class="mb-4 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-white/70 backdrop-blur">
+        <span class="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400"></span>
+        Currently booking July 2026
+      </p>
+      <h1 class="max-w-4xl text-5xl font-black leading-[1.05] tracking-tight md:text-7xl">
+        We edit videos that
+        <span class="bg-gradient-to-r from-fuchsia-400 via-pink-400 to-cyan-400 bg-clip-text text-transparent">
+          scroll-stop
+        </span>
+        the internet.
+      </h1>
+      <p class="mt-6 max-w-2xl text-base text-white/60 md:text-lg">
+        Editkaro.in is a social media marketing & video editing studio. Reels,
+        ads, gaming montages, brand films — we cut the work that grows pages.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a
+          href="#work"
+          class="rounded-full bg-gradient-to-r from-fuchsia-500 to-cyan-400 px-6 py-3 text-sm font-bold text-black transition hover:scale-[1.02]"
+        >
+          See the work ↓
+        </a>
+        <a
+          href="#contact"
+          class="rounded-full border border-white/15 bg-white/5 px-6 py-3 text-sm font-semibold backdrop-blur transition hover:bg-white/10"
+        >
+          Start a project
+        </a>
+      </div>
+
+      <!-- stats -->
+      <div class="mt-16 grid grid-cols-2 gap-6 border-t border-white/10 pt-8 md:grid-cols-4">
+        <div>
+          <div class="text-3xl font-black md:text-4xl">500+</div>
+          <div class="mt-1 text-xs text-white/50">Videos delivered</div>
+        </div>
+        <div>
+          <div class="text-3xl font-black md:text-4xl">80M+</div>
+          <div class="mt-1 text-xs text-white/50">Views generated</div>
+        </div>
+        <div>
+          <div class="text-3xl font-black md:text-4xl">120+</div>
+          <div class="mt-1 text-xs text-white/50">Happy creators</div>
+        </div>
+        <div>
+          <div class="text-3xl font-black md:text-4xl">9</div>
+          <div class="mt-1 text-xs text-white/50">Edit categories</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- work -->
+    <section id="work" class="relative z-10 mx-auto max-w-7xl px-6 pb-24">
+      <div class="mb-8 grid grid-cols-[minmax(0,1fr)_auto] items-end gap-4 sm:flex sm:items-end sm:justify-between">
+        <div class="min-w-0">
+          <h2 class="text-3xl font-black tracking-tight md:text-4xl">Selected work</h2>
+          <p class="mt-1 text-sm text-white/50">
+            Filter by category or search a project.
+          </p>
+        </div>
+        <input
+          id="search-input"
+          placeholder="Search…"
+          class="w-40 shrink-0 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm placeholder:text-white/40 focus:border-fuchsia-400 focus:outline-none sm:w-56"
+        />
+      </div>
+
+      <!-- filter pills -->
+      <div id="filter-pills" class="mb-8 flex flex-wrap gap-2">
+        <button
+          data-category="All"
+          class="rounded-full border px-4 py-1.5 text-sm transition border-transparent bg-gradient-to-r from-fuchsia-500 to-cyan-400 font-bold text-black"
+        >
+          All
+        </button>
+        <button
+          data-category="Short-Form"
+          class="rounded-full border px-4 py-1.5 text-sm transition border-white/10 bg-white/5 text-white/70 hover:bg-white/10"
+        >
+          Short-Form
+        </button>
+        <button
+          data-category="Long-Form"
+          class="rounded-full border px-4 py-1.5 text-sm transition border-white/10 bg-white/5 text-white/70 hover:bg-white/10"
+        >
+          Long-Form
+        </button>
+        <button
+          data-category="Gaming"
+          class="rounded-full border px-4 py-1.5 text-sm transition border-white/10 bg-white/5 text-white/70 hover:bg-white/10"
+        >
+          Gaming
+        </button>
+        <button
+          data-category="Football"
+          class="rounded-full border px-4 py-1.5 text-sm transition border-white/10 bg-white/5 text-white/70 hover:bg-white/10"
+        >
+          Football
+        </button>
+        <button
+          data-category="eCommerce Ads"
+          class="rounded-full border px-4 py-1.5 text-sm transition border-white/10 bg-white/5 text-white/70 hover:bg-white/10"
+        >
+          eCommerce Ads
+        </button>
+        <button
+          data-category="Documentary"
+          class="rounded-full border px-4 py-1.5 text-sm transition border-white/10 bg-white/5 text-white/70 hover:bg-white/10"
+        >
+          Documentary
+        </button>
+        <button
+          data-category="Color Grading"
+          class="rounded-full border px-4 py-1.5 text-sm transition border-white/10 bg-white/5 text-white/70 hover:bg-white/10"
+        >
+          Color Grading
+        </button>
+        <button
+          data-category="Anime"
+          class="rounded-full border px-4 py-1.5 text-sm transition border-white/10 bg-white/5 text-white/70 hover:bg-white/10"
+        >
+          Anime
+        </button>
+        <button
+          data-category="Ads"
+          class="rounded-full border px-4 py-1.5 text-sm transition border-white/10 bg-white/5 text-white/70 hover:bg-white/10"
+        >
+          Ads
+        </button>
+      </div>
+
+      <!-- grid -->
+      <div id="projects-grid" class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- Project 1 -->
+        <button
+          class="project-card group relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-white/5 text-left"
+          data-id="1"
+          data-category="Short-Form"
+          data-title="Reels that hook in 3 seconds"
+          data-client="Lifestyle Creator"
+          data-thumb="https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=800&q=80"
+          data-video="https://www.w3schools.com/html/mov_bbb.mp4"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=800&q=80"
+            alt="Reels that hook in 3 seconds"
+            loading="lazy"
+            class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-110"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-rose-500 to-orange-400 opacity-70 mix-blend-multiply transition group-hover:opacity-90"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+          <div class="absolute inset-0 grid place-items-center opacity-0 transition group-hover:opacity-100">
+            <div class="grid h-16 w-16 place-items-center rounded-full bg-white/95 text-black shadow-2xl">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </div>
+          </div>
+          <div class="absolute inset-x-0 bottom-0 p-5">
+            <span class="inline-block rounded-full bg-white/15 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider backdrop-blur">
+              Short-Form
+            </span>
+            <h3 class="mt-2 text-lg font-bold leading-tight">Reels that hook in 3 seconds</h3>
+            <p class="text-xs text-white/70">Lifestyle Creator</p>
+          </div>
+        </button>
+
+        <!-- Project 2 -->
+        <button
+          class="project-card group relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-white/5 text-left"
+          data-id="2"
+          data-category="Long-Form"
+          data-title="Cinematic vlog cutdown"
+          data-client="Travel YouTuber"
+          data-thumb="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=800&q=80"
+          data-video="https://www.w3schools.com/html/mov_bbb.mp4"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=800&q=80"
+            alt="Cinematic vlog cutdown"
+            loading="lazy"
+            class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-110"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-indigo-500 to-sky-400 opacity-70 mix-blend-multiply transition group-hover:opacity-90"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+          <div class="absolute inset-0 grid place-items-center opacity-0 transition group-hover:opacity-100">
+            <div class="grid h-16 w-16 place-items-center rounded-full bg-white/95 text-black shadow-2xl">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </div>
+          </div>
+          <div class="absolute inset-x-0 bottom-0 p-5">
+            <span class="inline-block rounded-full bg-white/15 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider backdrop-blur">
+              Long-Form
+            </span>
+            <h3 class="mt-2 text-lg font-bold leading-tight">Cinematic vlog cutdown</h3>
+            <p class="text-xs text-white/70">Travel YouTuber</p>
+          </div>
+        </button>
+
+        <!-- Project 3 -->
+        <button
+          class="project-card group relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-white/5 text-left"
+          data-id="3"
+          data-category="Gaming"
+          data-title="Valorant montage — ranked highlights"
+          data-client="Esports Creator"
+          data-thumb="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800&q=80"
+          data-video="https://www.w3schools.com/html/mov_bbb.mp4"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800&q=80"
+            alt="Valorant montage — ranked highlights"
+            loading="lazy"
+            class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-110"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-fuchsia-500 to-violet-500 opacity-70 mix-blend-multiply transition group-hover:opacity-90"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+          <div class="absolute inset-0 grid place-items-center opacity-0 transition group-hover:opacity-100">
+            <div class="grid h-16 w-16 place-items-center rounded-full bg-white/95 text-black shadow-2xl">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </div>
+          </div>
+          <div class="absolute inset-x-0 bottom-0 p-5">
+            <span class="inline-block rounded-full bg-white/15 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider backdrop-blur">
+              Gaming
+            </span>
+            <h3 class="mt-2 text-lg font-bold leading-tight">Valorant montage — ranked highlights</h3>
+            <p class="text-xs text-white/70">Esports Creator</p>
+          </div>
+        </button>
+
+        <!-- Project 4 -->
+        <button
+          class="project-card group relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-white/5 text-left"
+          data-id="4"
+          data-category="Football"
+          data-title="Matchday hype reel"
+          data-client="Local FC"
+          data-thumb="https://images.unsplash.com/photo-1517649763962-0c623066013b?w=800&q=80"
+          data-video="https://www.w3schools.com/html/mov_bbb.mp4"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1517649763962-0c623066013b?w=800&q=80"
+            alt="Matchday hype reel"
+            loading="lazy"
+            class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-110"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-emerald-500 to-lime-400 opacity-70 mix-blend-multiply transition group-hover:opacity-90"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+          <div class="absolute inset-0 grid place-items-center opacity-0 transition group-hover:opacity-100">
+            <div class="grid h-16 w-16 place-items-center rounded-full bg-white/95 text-black shadow-2xl">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </div>
+          </div>
+          <div class="absolute inset-x-0 bottom-0 p-5">
+            <span class="inline-block rounded-full bg-white/15 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider backdrop-blur">
+              Football
+            </span>
+            <h3 class="mt-2 text-lg font-bold leading-tight">Matchday hype reel</h3>
+            <p class="text-xs text-white/70">Local FC</p>
+          </div>
+        </button>
+
+        <!-- Project 5 -->
+        <button
+          class="project-card group relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-white/5 text-left"
+          data-id="5"
+          data-category="eCommerce Ads"
+          data-title="DTC product ad — 4x ROAS"
+          data-client="Skincare Brand"
+          data-thumb="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=800&q=80"
+          data-video="https://www.w3schools.com/html/mov_bbb.mp4"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=800&q=80"
+            alt="DTC product ad — 4x ROAS"
+            loading="lazy"
+            class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-110"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-amber-400 to-pink-500 opacity-70 mix-blend-multiply transition group-hover:opacity-90"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+          <div class="absolute inset-0 grid place-items-center opacity-0 transition group-hover:opacity-100">
+            <div class="grid h-16 w-16 place-items-center rounded-full bg-white/95 text-black shadow-2xl">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </div>
+          </div>
+          <div class="absolute inset-x-0 bottom-0 p-5">
+            <span class="inline-block rounded-full bg-white/15 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider backdrop-blur">
+              eCommerce Ads
+            </span>
+            <h3 class="mt-2 text-lg font-bold leading-tight">DTC product ad — 4x ROAS</h3>
+            <p class="text-xs text-white/70">Skincare Brand</p>
+          </div>
+        </button>
+
+        <!-- Project 6 -->
+        <button
+          class="project-card group relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-white/5 text-left"
+          data-id="6"
+          data-category="Documentary"
+          data-title="Streets of Banaras — short doc"
+          data-client="Indie Filmmaker"
+          data-thumb="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800&q=80"
+          data-video="https://www.w3schools.com/html/mov_bbb.mp4"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800&q=80"
+            alt="Streets of Banaras — short doc"
+            loading="lazy"
+            class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-110"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-stone-500 to-amber-700 opacity-70 mix-blend-multiply transition group-hover:opacity-90"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+          <div class="absolute inset-0 grid place-items-center opacity-0 transition group-hover:opacity-100">
+            <div class="grid h-16 w-16 place-items-center rounded-full bg-white/95 text-black shadow-2xl">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </div>
+          </div>
+          <div class="absolute inset-x-0 bottom-0 p-5">
+            <span class="inline-block rounded-full bg-white/15 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider backdrop-blur">
+              Documentary
+            </span>
+            <h3 class="mt-2 text-lg font-bold leading-tight">Streets of Banaras — short doc</h3>
+            <p class="text-xs text-white/70">Indie Filmmaker</p>
+          </div>
+        </button>
+
+        <!-- Project 7 -->
+        <button
+          class="project-card group relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-white/5 text-left"
+          data-id="7"
+          data-category="Color Grading"
+          data-title="Teal & orange color grade"
+          data-client="Wedding Studio"
+          data-thumb="https://images.unsplash.com/photo-1500051638674-ff996a0ec29e?w=800&q=80"
+          data-video="https://www.w3schools.com/html/mov_bbb.mp4"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1500051638674-ff996a0ec29e?w=800&q=80"
+            alt="Teal & orange color grade"
+            loading="lazy"
+            class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-110"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-cyan-500 to-orange-500 opacity-70 mix-blend-multiply transition group-hover:opacity-90"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+          <div class="absolute inset-0 grid place-items-center opacity-0 transition group-hover:opacity-100">
+            <div class="grid h-16 w-16 place-items-center rounded-full bg-white/95 text-black shadow-2xl">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </div>
+          </div>
+          <div class="absolute inset-x-0 bottom-0 p-5">
+            <span class="inline-block rounded-full bg-white/15 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider backdrop-blur">
+              Color Grading
+            </span>
+            <h3 class="mt-2 text-lg font-bold leading-tight">Teal & orange color grade</h3>
+            <p class="text-xs text-white/70">Wedding Studio</p>
+          </div>
+        </button>
+
+        <!-- Project 8 -->
+        <button
+          class="project-card group relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-white/5 text-left"
+          data-id="8"
+          data-category="Anime"
+          data-title="AMV — Demon Slayer edit"
+          data-client="Anime Page"
+          data-thumb="https://images.unsplash.com/photo-1578632767115-351597cf2477?w=800&q=80"
+          data-video="https://www.w3schools.com/html/mov_bbb.mp4"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1578632767115-351597cf2477?w=800&q=80"
+            alt="AMV — Demon Slayer edit"
+            loading="lazy"
+            class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-110"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-red-500 to-purple-600 opacity-70 mix-blend-multiply transition group-hover:opacity-90"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+          <div class="absolute inset-0 grid place-items-center opacity-0 transition group-hover:opacity-100">
+            <div class="grid h-16 w-16 place-items-center rounded-full bg-white/95 text-black shadow-2xl">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </div>
+          </div>
+          <div class="absolute inset-x-0 bottom-0 p-5">
+            <span class="inline-block rounded-full bg-white/15 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider backdrop-blur">
+              Anime
+            </span>
+            <h3 class="mt-2 text-lg font-bold leading-tight">AMV — Demon Slayer edit</h3>
+            <p class="text-xs text-white/70">Anime Page</p>
+          </div>
+        </button>
+
+        <!-- Project 9 -->
+        <button
+          class="project-card group relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-white/5 text-left"
+          data-id="9"
+          data-category="Ads"
+          data-title="Performance ad — finance app"
+          data-client="Fintech Startup"
+          data-thumb="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80"
+          data-video="https://www.w3schools.com/html/mov_bbb.mp4"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80"
+            alt="Performance ad — finance app"
+            loading="lazy"
+            class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-110"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-blue-600 to-teal-400 opacity-70 mix-blend-multiply transition group-hover:opacity-90"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+          <div class="absolute inset-0 grid place-items-center opacity-0 transition group-hover:opacity-100">
+            <div class="grid h-16 w-16 place-items-center rounded-full bg-white/95 text-black shadow-2xl">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </div>
+          </div>
+          <div class="absolute inset-x-0 bottom-0 p-5">
+            <span class="inline-block rounded-full bg-white/15 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider backdrop-blur">
+              Ads
+            </span>
+            <h3 class="mt-2 text-lg font-bold leading-tight">Performance ad — finance app</h3>
+            <p class="text-xs text-white/70">Fintech Startup</p>
+          </div>
+        </button>
+
+        <!-- Project 10 -->
+        <button
+          class="project-card group relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-white/5 text-left"
+          data-id="10"
+          data-category="Short-Form"
+          data-title="30-day reel series"
+          data-client="Fitness Coach"
+          data-thumb="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80"
+          data-video="https://www.w3schools.com/html/mov_bbb.mp4"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80"
+            alt="30-day reel series"
+            loading="lazy"
+            class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-110"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-yellow-400 to-red-500 opacity-70 mix-blend-multiply transition group-hover:opacity-90"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+          <div class="absolute inset-0 grid place-items-center opacity-0 transition group-hover:opacity-100">
+            <div class="grid h-16 w-16 place-items-center rounded-full bg-white/95 text-black shadow-2xl">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </div>
+          </div>
+          <div class="absolute inset-x-0 bottom-0 p-5">
+            <span class="inline-block rounded-full bg-white/15 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider backdrop-blur">
+              Short-Form
+            </span>
+            <h3 class="mt-2 text-lg font-bold leading-tight">30-day reel series</h3>
+            <p class="text-xs text-white/70">Fitness Coach</p>
+          </div>
+        </button>
+
+        <!-- Project 11 -->
+        <button
+          class="project-card group relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-white/5 text-left"
+          data-id="11"
+          data-category="Gaming"
+          data-title="BGMI clutch montage"
+          data-client="Streamer"
+          data-thumb="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=800&q=80"
+          data-video="https://www.w3schools.com/html/mov_bbb.mp4"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=800&q=80"
+            alt="BGMI clutch montage"
+            loading="lazy"
+            class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-110"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-orange-500 to-rose-600 opacity-70 mix-blend-multiply transition group-hover:opacity-90"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+          <div class="absolute inset-0 grid place-items-center opacity-0 transition group-hover:opacity-100">
+            <div class="grid h-16 w-16 place-items-center rounded-full bg-white/95 text-black shadow-2xl">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </div>
+          </div>
+          <div class="absolute inset-x-0 bottom-0 p-5">
+            <span class="inline-block rounded-full bg-white/15 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider backdrop-blur">
+              Gaming
+            </span>
+            <h3 class="mt-2 text-lg font-bold leading-tight">BGMI clutch montage</h3>
+            <p class="text-xs text-white/70">Streamer</p>
+          </div>
+        </button>
+
+        <!-- Project 12 -->
+        <button
+          class="project-card group relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-white/5 text-left"
+          data-id="12"
+          data-category="Long-Form"
+          data-title="Brand film — 90 second cut"
+          data-client="D2C Coffee"
+          data-thumb="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80"
+          data-video="https://www.w3schools.com/html/mov_bbb.mp4"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80"
+            alt="Brand film — 90 second cut"
+            loading="lazy"
+            class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-110"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-amber-700 to-yellow-500 opacity-70 mix-blend-multiply transition group-hover:opacity-90"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+          <div class="absolute inset-0 grid place-items-center opacity-0 transition group-hover:opacity-100">
+            <div class="grid h-16 w-16 place-items-center rounded-full bg-white/95 text-black shadow-2xl">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </div>
+          </div>
+          <div class="absolute inset-x-0 bottom-0 p-5">
+            <span class="inline-block rounded-full bg-white/15 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider backdrop-blur">
+              Long-Form
+            </span>
+            <h3 class="mt-2 text-lg font-bold leading-tight">Brand film — 90 second cut</h3>
+            <p class="text-xs text-white/70">D2C Coffee</p>
+          </div>
+        </button>
+      </div>
+
+      <!-- empty state -->
+      <p id="empty-state" class="hidden py-20 text-center text-white/50">
+        No projects match that search.
+      </p>
+    </section>
+
+    <!-- about -->
+    <section id="about" class="relative z-10 mx-auto max-w-7xl px-6 pb-24">
+      <div class="grid gap-10 rounded-3xl border border-white/10 bg-white/[0.03] p-8 backdrop-blur md:grid-cols-2 md:p-12">
+        <div>
+          <h2 class="text-3xl font-black md:text-4xl">
+            Built for creators<br />and brands that move fast.
+          </h2>
+          <p class="mt-4 text-white/60">
+            We are a small, obsessed team handling editing, motion graphics,
+            color, sound design and social strategy under one roof. Quick
+            turnarounds, async-friendly, fully remote.
+          </p>
+        </div>
+        <ul class="space-y-3 text-sm">
+          <li class="flex items-center gap-3 rounded-xl border border-white/10 bg-white/5 px-4 py-3">
+            <span class="grid h-6 w-6 place-items-center rounded-full bg-gradient-to-br from-fuchsia-500 to-cyan-400 text-xs font-black text-black">
+              ✓
+            </span>
+            <span class="text-white/80">Turnaround as fast as 24 hours</span>
+          </li>
+          <li class="flex items-center gap-3 rounded-xl border border-white/10 bg-white/5 px-4 py-3">
+            <span class="grid h-6 w-6 place-items-center rounded-full bg-gradient-to-br from-fuchsia-500 to-cyan-400 text-xs font-black text-black">
+              ✓
+            </span>
+            <span class="text-white/80">Unlimited revisions on every cut</span>
+          </li>
+          <li class="flex items-center gap-3 rounded-xl border border-white/10 bg-white/5 px-4 py-3">
+            <span class="grid h-6 w-6 place-items-center rounded-full bg-gradient-to-br from-fuchsia-500 to-cyan-400 text-xs font-black text-black">
+              ✓
+            </span>
+            <span class="text-white/80">Dedicated editor + producer</span>
+          </li>
+          <li class="flex items-center gap-3 rounded-xl border border-white/10 bg-white/5 px-4 py-3">
+            <span class="grid h-6 w-6 place-items-center rounded-full bg-gradient-to-br from-fuchsia-500 to-cyan-400 text-xs font-black text-black">
+              ✓
+            </span>
+            <span class="text-white/80">Monthly retainer or per-project pricing</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- cta -->
+    <section id="contact" class="relative z-10 mx-auto max-w-7xl px-6 pb-24 text-center">
+      <h2 class="mx-auto max-w-3xl text-4xl font-black tracking-tight md:text-6xl">
+        Got a video that needs to
+        <span class="bg-gradient-to-r from-fuchsia-400 to-cyan-400 bg-clip-text text-transparent">
+          actually pop
+        </span>
+        ?
+      </h2>
+      <p class="mx-auto mt-4 max-w-xl text-white/60">
+        Tell us about your channel, brand or campaign. We reply within a day.
+      </p>
+      <div class="mt-8 flex flex-wrap justify-center gap-3">
+        <a
+          href="mailto:hello@editkaro.in"
+          class="rounded-full bg-white px-6 py-3 text-sm font-bold text-black transition hover:bg-fuchsia-400"
+        >
+          hello@editkaro.in
+        </a>
+        <a
+          href="https://instagram.com"
+          target="_blank"
+          rel="noreferrer"
+          class="rounded-full border border-white/15 bg-white/5 px-6 py-3 text-sm font-semibold backdrop-blur transition hover:bg-white/10"
+        >
+          @editkaro.in
+        </a>
+      </div>
+    </section>
+
+    <footer class="relative z-10 border-t border-white/10 py-8 text-center text-xs text-white/40">
+      © 2026 Editkaro.in — Crafted with caffeine & keyframes.
+    </footer>
+
+    <!-- lightbox modal container -->
+    <div id="lightbox" class="fixed inset-0 z-50 hidden place-items-center bg-black/80 p-4 backdrop-blur-md">
+      <div class="relative w-full max-w-4xl overflow-hidden rounded-2xl border border-white/10 bg-[#0a0a0f]" id="lightbox-content">
+        <button
+          id="lightbox-close"
+          class="absolute right-4 top-4 z-10 grid h-9 w-9 place-items-center rounded-full bg-white/10 text-white backdrop-blur hover:bg-white/20"
+          aria-label="Close"
+        >
+          ✕
+        </button>
+        <video
+          id="lightbox-video"
+          src=""
+          poster=""
+          controls
+          class="aspect-video w-full bg-black"
+        ></video>
+        <div class="p-6">
+          <span class="text-xs font-semibold uppercase tracking-wider text-fuchsia-400" id="lightbox-category"></span>
+          <h3 class="mt-1 text-2xl font-bold" id="lightbox-title"></h3>
+          <p class="text-sm text-white/60" id="lightbox-client"></p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

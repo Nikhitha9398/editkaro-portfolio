@@ -1,0 +1,15 @@
+{
+  "name": "editkaro-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tailwindcss -i src/styles.css -o styles.css",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.2.1",
+    "tw-animate-css": "^1.3.4",
+    "vite": "^8.0.16"
+  }
+}
